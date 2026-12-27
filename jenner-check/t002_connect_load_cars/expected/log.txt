@@ -1,0 +1,35 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* From Connect.to.CAS.Viya.from.SAS94.sas: the CAS libref is pointed at a local directory so the steps run on their own */
+4          libname mycas ".";
+NOTE: Libref MYCAS was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_4379d7623c3a43b09350b8a61bd16c15
+5
+6          /* 1. Using the DATA STEP to load CAS */
+7          data mycas.cars;
+8             set sashelp.cars;
+9          run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set MYCAS.CARS has 100 observations and 15 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+10
+11         /* Create copy of HEART in SAS 9.4 WORK library */
+12         PROC COPY in=sashelp out=work ;
+13            SELECT heart ;
+14         run;
+NOTE: Copying SASHELP.HEART to WORK.HEART (memtype=DATA).
+NOTE: There were 50 observations read from the data set SASHELP.HEART.
+NOTE: The data set WORK.HEART has 50 observations and 17 variables.
+NOTE: PROCEDURE COPY used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

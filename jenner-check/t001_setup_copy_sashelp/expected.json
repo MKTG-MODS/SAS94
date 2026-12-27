@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-27T07:15:00Z",
+  "_captured_run_id": "r_230d437873de4613b1efd23bfa04a852",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Copying SASHELP.BASEBALL to SAS7BDAT.BASEBALL (memtype=DATA).",
+    "NOTE: The data set SAS7BDAT.BASEBALL has 68 observations and 24 variables.",
+    "NOTE: Copying SASHELP.CARS to SAS7BDAT.CARS (memtype=DATA).",
+    "NOTE: The data set SAS7BDAT.CARS has 100 observations and 15 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
