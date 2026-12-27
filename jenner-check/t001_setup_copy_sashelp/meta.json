@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_setup_copy_sashelp",
+  "source_file": "setup.sas",
+  "source_blob_sha": "19f7fa09c978261879120fde69f3fe950507d563",
+  "source_commit": "585a6557159400c25b3e0cf0aca3ba13263a16e6",
+  "notes": "libname+PROC COPY of sashelp baseball/cars/heart; CAS libref pointed at the working directory"
+}

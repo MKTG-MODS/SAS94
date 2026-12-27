@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_connect_load_cars",
+  "source_file": "Connect.to.CAS.Viya.from.SAS94.sas",
+  "source_blob_sha": "79552a3c017b6ac1cfffa1202c13199538a283d3",
+  "source_commit": "585a6557159400c25b3e0cf0aca3ba13263a16e6",
+  "notes": "DATA step load of sashelp.cars and PROC COPY of heart; CAS libref pointed at the working directory"
+}
